@@ -1,0 +1,9 @@
+07-构建与发布/build/
+07-构建与发布/tmp/
+07-构建与发布/.cache/
+**/__pycache__/
+**/.cache/
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
